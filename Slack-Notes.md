@@ -1,3 +1,5 @@
+### [Slack Spike](https://github.com/austinhedeen-401-advanced-javascript/slack-spike)
+
 ## Slack API Links
 
 [An introduction to Slack apps](https://api.slack.com/start/overview)
