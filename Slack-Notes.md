@@ -38,3 +38,9 @@
         "text": "Hello, world"
       }
       ```
+### Slack commands
+Basic pattern is:
+
+* A user in Slack types in the message box with the command, and submits it.
+* A data payload is sent via an HTTP POST request to the URL configured for that command in your app.
+* The app responds in some way.
