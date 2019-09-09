@@ -38,7 +38,7 @@
         "text": "Hello, world"
       }
       ```
-### Slack commands
+## Slack commands
 Basic pattern is:
 
 * A user in Slack types in the message box with the command, and submits it.
