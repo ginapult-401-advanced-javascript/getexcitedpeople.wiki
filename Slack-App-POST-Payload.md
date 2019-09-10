@@ -1,3 +1,7 @@
+### [Preparing your app to receive Commands](https://api.slack.com/slash-commands#app_command_handling)
+
+> For example, imagine a workspace at example.slack.com installed an app with a command called /weather. If someone on that workspace types /weather 94070 in their #test channel and submits it, the following payload would be sent to the app:
+
 ```
 token=gIkuvaNzQIHg97ATvDxqgjtO
 &team_id=T0001
