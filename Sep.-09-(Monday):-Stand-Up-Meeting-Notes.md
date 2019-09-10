@@ -28,6 +28,8 @@ What's next
 ----------
 
 Bring personal inspirations (10)
+
+
 Agree on development flow
 - branch -> dev -> PR -> review -> merge
 - reviewing: who? how?
