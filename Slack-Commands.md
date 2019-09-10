@@ -1,4 +1,4 @@
-*Updated 9/8*
+*(Updated Sep. 8, 2019)*
 
 #### `/testcommand` Test command description
 
